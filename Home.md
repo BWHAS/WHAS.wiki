@@ -10,5 +10,5 @@ WHAS Stands for Wange(@ShanlinhuHu) HTML Adventure Story. It is inspired by a sc
 * Safari 5+
 
 ## Using WHAS
-[Getting Started](getting-started)
-[Adding New EVENT Object](adding-new-event-object)
+* [Getting Started](getting-started)
+* [Adding New EVENT Object](adding-new-event-object)
